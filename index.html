@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Emergency Helplines</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body>
+    <!-- header section -->
+    <header
+      class="flex items-center justify-between bg-white shadow px-[25px] py-[60px] h-[100px]"
+    >
+      <!-- Left Side: Logo + Text -->
+      <div class="flex items-center gap-2">
+        <img src="./assets/logo.png" alt="logo" class="w-8 h-8 rounded-full" />
+        <div class="flex flex-col leading-tight">
+          <span class="font-semibold text-green-900 text-sm">Emergency</span>
+          <span class="font-semibold text-green-900 text-sm">Service</span>
+        </div>
+      </div>
+
+      <!-- Right Side: Icons + Button -->
+      <div class="flex items-center justify-center gap-3">
+        <!-- Heart -->
+        <div
+          class="flex items-center gap-1 bg-green-100 px-2 py-1 rounded-full"
+        >
+          <span id="counted" class="text-sm font-medium">0</span
+          ><img src="./assets/heart.png" alt="" height="22px" width="22px" />
+          <span class=""><i class="fa-solid fa-heart text-red-500"></i></span>
+        </div>
+
+        <!-- Coin -->
+        <div
+          class="flex items-center gap-1 bg-yellow-100 px-2 py-1 rounded-full"
+        >
+          <span id="coin_count" class="text-sm font-medium">100</span>
+          <img src="./assets/coin.png" alt="" height="22px" width="22px" />
+          <span class=""
+            ><i class="fa-brands fa-bitcoin text-amber-500"></i
+          ></span>
+        </div>
+
+        <!-- Button -->
+        <button
+          class="bg-green-600 hover:bg-green-700 text-white px-4 py-1 rounded-full text-sm font-medium"
+        >
+          2 Copy
+        </button>
+      </div>
+    </header>
+    <!-- main - section -->
+    <section
+      class="main_section items-center flex flex-col justify-center h-[240px] bg-gradient-to-r from-[#013223] via-[#006747] to-[#013223]"
+    >
+      <img class="h-[92px] w-[92px]" src="./assets/logo-dark.png" alt="" />
+      <h1 class="text-[25px] text-white font-bold">
+        Emergency Service Directory
+      </h1>
+      <p class="text-gray-100">
+        Emergency Service Directory Government Emergency Services at Your
+        Fingertip - A Project by Government of the People's Republic of
+        Bangladesh
+      </p>
+
+  </body>
+</html>
